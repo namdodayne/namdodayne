@@ -1,47 +1,38 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/typing-dark.svg">
-    <img src="assets/typing-light.svg" alt="building small tools for offensive security">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
+    <img src="assets/hero-light.svg" width="840" alt="namdodayne@github. Role: Cybersecurity Engineer. Cert: OSCP. Location: Vietnam. Motto: learn, test, break, secure. Contact: t.me/namdodayne">
+  </picture>
+</p>
+
+<h3 align="center">Projects</h3>
+
+<p align="center">
+  <a href="https://github.com/namdodayne/container-inventory" title="container-inventory: Docker host inventory and Splunk add-on"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tiles/container-inventory-dark.svg"><img src="assets/tiles/container-inventory-light.svg" width="100" alt="container-inventory"></picture></a>
+  <a href="https://github.com/namdodayne/ssh-tint" title="ssh-tint: per-host terminal tint for SSH"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tiles/ssh-tint-dark.svg"><img src="assets/tiles/ssh-tint-light.svg" width="100" alt="ssh-tint"></picture></a>
+  <a href="https://github.com/namdodayne/php74-patched-images" title="php74-patched-images: PHP 7.4 images patched for PHP2Shell"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tiles/php74-patched-images-dark.svg"><img src="assets/tiles/php74-patched-images-light.svg" width="100" alt="php74-patched-images"></picture></a>
+  <a href="https://github.com/namdodayne/codemode-py" title="codemode-py: sandboxed agent code, secrets stay host-side"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tiles/codemode-py-dark.svg"><img src="assets/tiles/codemode-py-light.svg" width="100" alt="codemode-py"></picture></a>
+  <a href="https://github.com/namdodayne/pickchamp" title="pickchamp: draft and tier builder with a point budget"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tiles/pickchamp-dark.svg"><img src="assets/tiles/pickchamp-light.svg" width="100" alt="pickchamp"></picture></a>
+  <a href="https://github.com/namdodayne/learning-archive" title="learning-archive: coursework and self-study code"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tiles/learning-archive-dark.svg"><img src="assets/tiles/learning-archive-light.svg" width="100" alt="learning-archive"></picture></a>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tiles/3block-capstone-dark.svg"><img src="assets/tiles/3block-capstone-light.svg" width="100" alt="3block-capstone (coming soon)" title="3block-capstone: URL safety checker, coming soon"></picture>
+</p>
+
+<h3 align="center">Toolbox</h3>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/toolbox-dark.svg">
+    <img src="assets/toolbox-light.svg" width="840" alt="Offensive: Burp Suite. Defense and ops: Splunk, Elastic, Cloudflare, Grafana. Languages: Python, Bash, Rust, JavaScript, Node.js. Infra: Docker, Linux, Git. AI agents: Claude Code, Codex.">
   </picture>
 </p>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/terminal-dark.svg">
-    <img src="assets/terminal-light.svg" width="720" alt="$ whoami: penetration tester, security engineer. $ cat certs.txt: OSCP. $ ls ~/tools: container-inventory, codemode-py, ssh-tint, php74-patched-images, pickchamp">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/namdodayne/namdodayne/output/snake-dark.svg">
+    <img src="https://raw.githubusercontent.com/namdodayne/namdodayne/output/snake-light.svg" alt="Contribution graph being eaten by a snake">
   </picture>
 </p>
 
-### Projects
-
 <p align="center">
-  <a href="https://github.com/namdodayne/container-inventory"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/container-inventory-dark.svg"><img src="assets/cards/container-inventory-light.svg" width="380" alt="container-inventory: Docker host inventory and Splunk add-on, Python"></picture></a>
-  <a href="https://github.com/namdodayne/codemode-py"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/codemode-py-dark.svg"><img src="assets/cards/codemode-py-light.svg" width="380" alt="codemode-py: sandboxed agent code with host-side secrets, Python"></picture></a>
-  <a href="https://github.com/namdodayne/ssh-tint"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/ssh-tint-dark.svg"><img src="assets/cards/ssh-tint-light.svg" width="380" alt="ssh-tint: per-host terminal tint for SSH, Shell"></picture></a>
-  <a href="https://github.com/namdodayne/php74-patched-images"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/php74-patched-images-dark.svg"><img src="assets/cards/php74-patched-images-light.svg" width="380" alt="php74-patched-images: PHP 7.4 images patched for PHP2Shell, Shell"></picture></a>
-  <a href="https://github.com/namdodayne/pickchamp"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/pickchamp-dark.svg"><img src="assets/cards/pickchamp-light.svg" width="380" alt="pickchamp: draft and tier builder with a point budget, JavaScript"></picture></a>
-  <a href="https://github.com/namdodayne/learning-archive"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/learning-archive-dark.svg"><img src="assets/cards/learning-archive-light.svg" width="380" alt="learning-archive: coursework and self-study code, history kept"></picture></a>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/3block-capstone-dark.svg"><img src="assets/cards/3block-capstone-light.svg" width="380" alt="3block-capstone: URL safety checker capstone project, coming soon"></picture>
+  <a href="https://cv.namvo.io.vn/OSCP.pdf">OSCP certificate</a> · <a href="https://t.me/namdodayne">Telegram</a>
 </p>
-
-### Toolbox
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/skills-dark.svg">
-  <img src="assets/skills-light.svg" height="48" alt="Linux, Bash, Python, JavaScript, Node.js, Docker, Git">
-</picture>
-
-Burp Suite · Claude Code · Splunk
-
-### Certifications
-
-[OSCP — Offensive Security Certified Professional](https://cv.namvo.io.vn/OSCP.pdf)
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/namdodayne/namdodayne/output/snake-dark.svg">
-  <img src="https://raw.githubusercontent.com/namdodayne/namdodayne/output/snake-light.svg" alt="Contribution graph being eaten by a snake">
-</picture>
-
-### Contact
-
-Telegram [@namdodayne](https://t.me/namdodayne)
