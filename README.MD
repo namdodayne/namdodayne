@@ -23,12 +23,3 @@
     <img src="assets/toolbox-light.svg" width="840" alt="Offensive: Burp Suite. Defense and ops: Splunk, Elastic, Cloudflare, Grafana. Languages: Python, Bash, Rust, JavaScript. Infra: Docker, Linux, Git, Nginx, CI/CD, Tailscale. AI agents: Claude Code, Codex, Orca.">
   </picture>
 </p>
-
-<h3 align="center">Activity</h3>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/namdodayne/namdodayne/output/snake-dark.svg">
-    <img src="https://raw.githubusercontent.com/namdodayne/namdodayne/output/snake-light.svg" alt="Contribution graph being eaten by a snake">
-  </picture>
-</p>
