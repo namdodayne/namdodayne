@@ -32,7 +32,3 @@
     <img src="https://raw.githubusercontent.com/namdodayne/namdodayne/output/snake-light.svg" alt="Contribution graph being eaten by a snake">
   </picture>
 </p>
-
-<p align="center">
-  <a href="https://cv.namvo.io.vn/OSCP.pdf">OSCP certificate</a> · <a href="https://t.me/namdodayne">Telegram</a>
-</p>
