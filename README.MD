@@ -1,67 +1,32 @@
-<h1 align="center">Hi, I'm namdodayne 👋</h1>
+```text
+┌─[ namdodayne@github ]
+├─ role    : penetration tester / security engineer
+├─ cert    : OSCP
+└─ builds  : small tools for security and ops work
+```
 
-<p align="center">
-  <strong>Security enthusiast • Pentester in progress • Builder of practical tools</strong>
-</p>
+## Projects
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Security-AppSec%20%7C%20Pentest%20%7C%20Red%20Team-red?style=for-the-badge" alt="Security Badge" />
-  <img src="https://img.shields.io/badge/STATUS-ONLINE-00ff88?style=for-the-badge&logo=github" alt="STATUS ONLINE" />
-  <img src="https://img.shields.io/badge/MODE-HACKER-ff2bd6?style=for-the-badge&logo=securityscorecard&logoColor=white" alt="HACKER MODE" />
-</p>
+| Project | What it does |
+|---|---|
+| [container-inventory](https://github.com/namdodayne/container-inventory) | Docker host inventory: images, tech stack, app versions, stale containers. Stdlib-only Python, Splunk UF add-on. |
+| [codemode-py](https://github.com/namdodayne/codemode-py) | Python Code Mode skill: agent code runs sandboxed while secrets stay in the host CLI. |
+| [ssh-tint](https://github.com/namdodayne/ssh-tint) | Tint your terminal per SSH host and get a coloured `[user@host]` prompt. Nothing installed remotely. |
+| [php74-patched-images](https://github.com/namdodayne/php74-patched-images) | PHP 7.4 Docker images patched for the PHP2Shell CVEs, with side-by-side verification. |
+| [pickchamp](https://github.com/namdodayne/pickchamp) | Draft and tier builder with a point budget. Plain HTML/CSS/JS, one Docker command. |
 
----
+## Certifications
 
-## Security & Growth
+- **OSCP** (Offensive Security Certified Professional): [certificate](https://cv.namvo.io.vn/OSCP.pdf)
 
-- 🔎 Web security, AppSec, and red team basics
-- 🧪 Lab practice, CTFs, and vuln research
-- 🧱 Threat modeling, secure design, and defensive awareness
-- 📚 Learning, testing, breaking, securing, repeating
-
-## Tech
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=linux,bash,python,js,nodejs,git,github,vscode,gcp" />
-</p>
+## Tools
 
 <p align="left">
-  <img src="https://img.shields.io/badge/Burp%20Suite-5B4BFF?style=for-the-badge&logo=burpsuite&logoColor=white" alt="Burp Suite" />
-  <img src="https://img.shields.io/badge/Claude-FF6A00?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude" />
-  <img src="https://img.shields.io/badge/Hermes%20Agent-D4A017?style=for-the-badge&logo=github&logoColor=white" alt="Hermes Agent" />
+  <img src="https://skillicons.dev/icons?i=linux,bash,python,js,nodejs,docker,git" alt="Linux, Bash, Python, JavaScript, Node.js, Docker, Git" />
 </p>
 
-## Stats
+Burp Suite · Claude Code · Splunk
 
-<table align="center" width="100%">
-  <tr>
-    <td width="50%" valign="top">
-      <h3>ACCESS GRANTED</h3>
-      <pre>
-┌─[ profile://namdodayne ]
-├─ security: enthusiast
-├─ mode: pentester in progress
-├─ toolkit: burp / claude / hermes / gcp
-└─ mission: learn • test • break • secure</pre>
-    </td>
-    <td width="50%" valign="top">
-      <h3>SYSTEM METRICS</h3>
-      <p>
-        <b>Status:</b> Learning &amp; Building<br/>
-        <b>Focus:</b> Web Security, AppSec, Red Team<br/>
-        <b>Signal:</b> High<br/>
-        <b>Noise:</b> Low<br/>
-      </p>
-    </td>
-  </tr>
-</table>
+## Contact
 
-## Connect
-
-- Tele: namdodayne
-
----
-
-<p align="center">
-  <i>"Learn, test, break, secure, repeat."</i>
-</p>
+Telegram: [@namdodayne](https://t.me/namdodayne)
