@@ -14,7 +14,7 @@
   <a href="https://github.com/namdodayne/codemode-py" title="codemode-py: sandboxed agent code, secrets stay host-side"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tiles/codemode-py-dark.svg"><img src="assets/tiles/codemode-py-light.svg" width="100" alt="codemode-py"></picture></a>
   <a href="https://github.com/namdodayne/pickchamp" title="pickchamp: draft and tier builder with a point budget"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tiles/pickchamp-dark.svg"><img src="assets/tiles/pickchamp-light.svg" width="100" alt="pickchamp"></picture></a>
   <a href="https://github.com/namdodayne/learning-archive" title="learning-archive: coursework and self-study code"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tiles/learning-archive-dark.svg"><img src="assets/tiles/learning-archive-light.svg" width="100" alt="learning-archive"></picture></a>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tiles/3block-capstone-dark.svg"><img src="assets/tiles/3block-capstone-light.svg" width="100" alt="3block-capstone (coming soon)" title="3block-capstone: URL safety checker, coming soon"></picture>
+  <a href="https://github.com/namdodayne/3block-capstone" title="3block-capstone: URL safety checker, capstone project"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tiles/3block-capstone-dark.svg"><img src="assets/tiles/3block-capstone-light.svg" width="100" alt="3block-capstone"></picture></a>
 </p>
 
 <h3 align="center">Toolbox</h3>
