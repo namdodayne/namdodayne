@@ -24,6 +24,8 @@
   </picture>
 </p>
 
+<h3 align="center">Activity</h3>
+
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/namdodayne/namdodayne/output/snake-dark.svg">
