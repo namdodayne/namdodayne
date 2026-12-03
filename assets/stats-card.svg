@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="270" height="312" viewBox="0 0 270 312" role="img" aria-labelledby="t d">
+  <title id="t">PLAYER STATS — namdodayne</title>
+  <desc id="d">PLAYER namdodayne. CLASS Cybersecurity Engineer. CERT OSCP. REGION Vietnam. MOTTO learn, test, break, secure. CONTACT t.me/namdodayne.</desc>
+  <style>
+    text { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; }
+    .k { fill: #d97757; font-size: 10px; letter-spacing: 2px; font-weight: 700; }
+    .kb { fill: #5fe0f2; font-size: 10px; letter-spacing: 2px; font-weight: 700; }
+    .v { fill: #e6eaf4; font-size: 14px; }
+    .hi { fill: #ffb08a; font-size: 14px; font-weight: 700; }
+    .ln { fill: #5fe0f2; font-size: 14px; }
+    .p { fill: #7ee787; } .cmd { fill: #e6eaf4; font-size: 13px; }
+    .dim { fill: #6b7390; font-size: 10px; letter-spacing: 2px; }
+    .cur { fill: #d97757; animation: b 1.1s steps(1) infinite; } @keyframes b { 50% { opacity: 0; } }
+  </style>
+  <!-- same game-screen look as the GIF: opaque dark panel + thin slate border, reads on light and dark pages -->
+  <rect x="0.5" y="0.5" width="269" height="311" fill="#06070b" stroke="#3a4262"/>
+  <rect x="1" y="1" width="268" height="4" fill="#d97757"/>
+  <rect x="1" y="5" width="268" height="1" fill="#5fe0f2" opacity="0.6"/>
+  <text x="16" y="26" class="dim">PLAYER STATS</text>
+  <rect x="226" y="18" width="6" height="6" fill="#d97757"/><rect x="236" y="18" width="6" height="6" fill="#3a4262"/><rect x="246" y="18" width="6" height="6" fill="#5fe0f2"/>
+  <text x="16" y="50" class="cmd"><tspan class="p">$</tspan> nmap -sV namdodayne</text>
+  <line x1="16" y1="62" x2="254" y2="62" stroke="#262c44"/>
+  <text x="16" y="84" class="k">PLAYER</text><text x="16" y="101" class="hi">namdodayne</text>
+  <text x="16" y="124" class="k">CLASS</text><text x="16" y="141" class="v">Cybersecurity Engineer</text>
+  <text x="16" y="164" class="k">CERT</text><text x="16" y="181" class="v">OSCP</text>
+  <text x="140" y="164" class="kb">REGION</text><text x="140" y="181" class="v">Vietnam</text>
+  <text x="16" y="204" class="k">MOTTO</text><text x="16" y="221" class="v">learn·test·break·secure</text>
+  <text x="16" y="244" class="kb">CONTACT</text><text x="16" y="261" class="ln">t.me/namdodayne</text>
+  <line x1="16" y1="276" x2="254" y2="276" stroke="#262c44"/>
+  <text x="16" y="298" class="cmd"><tspan class="p">$</tspan></text><rect class="cur" x="30" y="288" width="8" height="13"/>
+</svg>

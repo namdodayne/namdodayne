@@ -1,8 +1,6 @@
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-    <img src="assets/hero-light.svg" width="840" alt="namdodayne@github. Role: Cybersecurity Engineer. Cert: OSCP. Location: Vietnam. Motto: learn, test, break, secure. Contact: t.me/namdodayne">
-  </picture>
+  <img src="assets/hero.gif" width="540" alt="Pixel-art duel: a terminal robot (Claude Code, red team) fights an orca (blue team) with code blades; each move is a real tool command such as nmap, tailscale lock, burp, git revert, codex exec and gh workflow run.">
+  <img src="assets/stats-card.svg" width="270" alt="Player stats. Player: namdodayne. Class: Cybersecurity Engineer. Cert: OSCP. Region: Vietnam. Motto: learn, test, break, secure. Contact: t.me/namdodayne.">
 </p>
 
 <h3 align="center">Projects</h3>
